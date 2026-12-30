@@ -1,4 +1,4 @@
-# AI Mastery Roadmap: From Perceptron to Frontier Systems
+# AI Mastery Roadmap: From Perceptron to Frontier Systems - (More of hands-on, and less theory. Check V2 for more theory)
 
 A first-principles, code-first curriculum designed to take you from a single artificial neuron to understanding, building, and deploying modern AI systems.
 
